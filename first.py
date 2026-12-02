@@ -1,5 +1,5 @@
-print("Heloo!,This is my first Python code")
+print("Hello!,This is my first python code")
 Name = "Vishakha"
 Age = 20
-print("My Name is:",Name)
-print("My Age is:",Age)
+print("My name is:",Name)
+print("My age is:",Age)
